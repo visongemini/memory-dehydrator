@@ -1,0 +1,37 @@
+{
+  "name": "memory-dehydrator",
+  "description": "长期记忆系统 - 通过脱水压缩自动保存用户偏好和关键信息，并在未来对话中智能唤醒",
+  "version": "1.0.0",
+  "author": "Banana (OpenClaw)",
+  "license": "MIT",
+  "homepage": "https://github.com/badvison/memory-dehydrator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/badvison/memory-dehydrator.git"
+  },
+  "keywords": [
+    "memory",
+    "long-term-memory",
+    "embedding",
+    "semantic-search",
+    "ai-memory",
+    "sentence-transformers"
+  ],
+  "requires": {
+    "python": ">=3.11",
+    "packages": [
+      "sentence-transformers",
+      "numpy"
+    ]
+  },
+  "entry": {
+    "cli": "mm.py",
+    "module": "memory_manager_full"
+  },
+  "scripts": {
+    "stats": "python3 mm.py stats",
+    "save": "python3 mm.py save",
+    "search": "python3 mm.py search",
+    "inject": "python3 mm.py inject"
+  }
+}
